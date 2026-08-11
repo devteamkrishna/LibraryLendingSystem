@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Publish: Microsoft cloud Sandbox",
+      "request": "launch",
+      "type": "al",
+      "environmentType": "Sandbox",
+      "environmentName": "Sandbox",
+      "server": "https://businesscentral.dynamics.com",
+      "tenant": "krishnainnovativesoftwareso.onmicrosoft.com",
+      "authentication": "AAD",
+      "startupObjectId": 50230,
+      "startupObjectType": "Page",
+      "breakOnError": "All",
+      "breakOnRecordWrite": "None",
+      "launchBrowser": true,
+      "schemaUpdateMode": "Synchronize"
+    }
+  ]
+}
